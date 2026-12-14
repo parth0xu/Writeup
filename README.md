@@ -14,7 +14,6 @@ Writeups for challenges I solved in CTF competitions, grouped by event. Each fol
 
 ## Related
 
-- [HackTheBox writeups](https://github.com/parth0xu/htb-writeups)
 - [TryHackMe writeups](https://github.com/parth0xu/THM-writeups)
 
 ## Note
