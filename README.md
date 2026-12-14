@@ -1,21 +1,24 @@
-# Writeup Collection
+# CTF Writeups
 
-This repository contains my CTF and challenge writeups.
+Writeups for challenges I solved in CTF competitions, grouped by event. Each folder has one file per challenge, covering the approach, the exploit or solution steps, and the flag.
 
-## Break The Syntax
+## Events
 
-All writeups for this set are in the `Break The Syntax/` folder.
+| Event | Folder |
+|---|---|
+| Break The Syntax | [Break The Syntax](./Break%20The%20Syntax) |
+| KubSTU CTF | [KubSTU CTF](./KubSTU%20CTF) |
+| LPU CyberWar 2K26 | [LPU-CYBERWAR-2K26](./LPU-CYBERWAR-2K26) |
+| OWASP Hackers Gambit 2025 | [OWASP-Hackers-Gambit-2025](./OWASP-Hackers-Gambit-2025) |
+| TRYST CTF 2026 | [TRYST-CTF-2026](./TRYST-CTF-2026) |
 
-### Included Writeups
+## Related
 
-- `Shellcode: 1.11 You Can (Not) Execute.md`
-- `Stepping Stones.md`
-- `fcp.md`
-- `flagchecker.md`
-- `myfirstflag.md`
-- `pokecollector.md`
-- `ponibarn.md`
+- [HackTheBox writeups](https://github.com/parth0xu/htb-writeups)
+- [TryHackMe writeups](https://github.com/parth0xu/THM-writeups)
 
-## Acknowledgement
+## Note
 
-These writeups are solved and documented by **parth0xu**.
+These are for educational purposes, covering challenges from completed CTF events.
+
+Author: [parth0xu](https://github.com/parth0xu)
